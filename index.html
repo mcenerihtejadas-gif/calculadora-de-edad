@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Edad Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="tarjeta">
+        <form id="form-edad" class="contenedor-inputs">
+            <div class="grupo-input">
+                <label for="dia">DÍA</label>
+                <input type="number" id="dia" placeholder="DD">
+                <small class="error-text"></small>
+            </div>
+            <div class="grupo-input">
+                <label for="mes">MES</label>
+                <input type="number" id="mes" placeholder="MM">
+                <small class="error-text"></small>
+            </div>
+            <div class="grupo-input">
+                <label for="anio">AÑO</label>
+                <input type="number" id="anio" placeholder="AAAA">
+                <small class="error-text"></small>
+            </div>
+        </form>
+
+        <div class="divisor-accion">
+            <hr>
+            <button id="btn-calcular" type="submit" form="form-edad">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M5 12H19" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <section class="resultados">
+            <h1><span id="res-anios">--</span> años</h1>
+            <h1><span id="res-meses">--</span> meses</h1>
+            <h1><span id="res-dias">--</span> días</h1>
+        </section>
+    </main>
+
+    <script src="javacript.js"></script>
+</body>
+</html>
